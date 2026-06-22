@@ -1,0 +1,9 @@
+#支持的浏览器范围配置
+#> 1%表示支持全球使用量超过1%的浏览器版本
+> 1% 
+#last 2 versions表示支持每个浏览器的最后两个版本
+last 2 versions
+#not dead表示排除已经被官方声明为不再支持的浏览器版本
+not dead
+#not ie 11表示不支持IE 11浏览器
+not ie 11
